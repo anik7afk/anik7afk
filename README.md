@@ -4,9 +4,10 @@
 
 <br/>
 
-# anik
 
-*wheel of adaptation — trial and error, endlessly*
+
+wheel of adatption
+
 
 <br/>
 
